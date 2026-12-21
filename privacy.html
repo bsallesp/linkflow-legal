@@ -4,23 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — LinkFlow</title>
-  <style>
-    :root { color-scheme: light; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; color: #0f172a; background: #f8fafc; line-height: 1.65; }
-    main { max-width: 760px; margin: 0 auto; padding: 64px 24px; }
-    .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 32px; text-decoration: none; color: inherit; }
-    .brand img { width: 56px; height: 56px; border-radius: 14px; }
-    .brand strong { font-size: 1.4rem; letter-spacing: -0.01em; }
-    h1 { font-size: 2rem; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 6px; }
-    h2 { font-size: 1.15rem; margin: 32px 0 8px; }
-    p, li { margin: 0 0 10px; }
-    ul { padding-left: 22px; }
-    a { color: #0f766e; }
-    .updated { color: #64748b; font-size: 0.9rem; margin-bottom: 28px; }
-    .notice { background: #ecfeff; border: 1px solid #a5f3fc; border-radius: 12px; padding: 16px 18px; margin-top: 28px; font-size: 0.95rem; }
-    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 0.9rem; color: #64748b; }
-  </style>
+  <link rel="stylesheet" href="legal.css">
 </head>
 <body>
   <main>
@@ -29,17 +13,19 @@
       <strong>LinkFlow</strong>
     </a>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 20, 2026</p>
+    <p class="updated">Last updated: December 21, 2026</p>
 
-    <p>LinkFlow is an employee advocacy tool for recruiting teams. This policy explains what data LinkFlow processes when a campaign owner or an advocate uses the application, why we process it, and the choices you have.</p>
+    <p>LinkFlow is an employee advocacy tool for recruiting teams. This policy explains what data LinkFlow processes when a visitor opens the public pages or a campaign owner or advocate uses the application, why we process it, and the choices you have.</p>
 
     <h2>1. Data we collect</h2>
     <ul>
       <li><strong>LinkedIn authorization data:</strong> your LinkedIn member ID (<code>sub</code>) and OAuth access token. Tokens are encrypted at rest.</li>
       <li><strong>Campaign and publication data:</strong> campaign briefs, suggested copy, drafts you edit, links, publication records, timestamps and integration attempt logs.</li>
-      <li><strong>Account and workspace data:</strong> the information needed to operate your LinkFlow account and assign campaigns to advocates.</li>
+      <li><strong>Account and workspace data:</strong> the information needed to operate your LinkFlow account and assign campaigns to advocates, including the display name typed in LinkFlow.</li>
+      <li><strong>Plan and billing data:</strong> when subscriptions are enabled and you choose a paid plan, LinkFlow stores your plan, subscription status and the Stripe customer and subscription identifiers. Payments are processed by Stripe; LinkFlow never receives or stores your card details.</li>
+      <li><strong>Aggregate usage counters:</strong> the public pages report the event name only (for example a page view or a click on a plan). LinkFlow stores only the daily total per event. These counters contain no cookies, IP addresses, user identifiers or personal data.</li>
       <li><strong>In-app notifications:</strong> reminders about new campaign assignments and LinkedIn reconnection, linked to your LinkFlow account. LinkFlow sends no email and no LinkedIn messages.</li>
-      <li><strong>Technical logs:</strong> IP address, user agent, requested URL and error details, used for security and troubleshooting and retained for a short period. The production access gate sends one-time access codes to the operator through Telegram and may include the request IP, host and browser user agent in that message.</li>
+      <li><strong>Technical logs:</strong> IP address, user agent, requested URL and error details, used for security and troubleshooting and retained for a short period. The operator access gate for the Operations Center sends one-time access codes to the operator through Telegram and may include the request IP, host and browser user agent in that message.</li>
     </ul>
     <p>We do not store your LinkedIn name, profile photo or email address. We do not collect candidate data, LinkedIn analytics, connections or posts from your feed.</p>
 
@@ -48,6 +34,8 @@
       <li>Authenticate you with LinkedIn using OpenID Connect.</li>
       <li>Publish a post to your own LinkedIn profile only after you review it and click <strong>Publish now</strong>.</li>
       <li>Show in-app notifications for new campaign assignments and LinkedIn reconnection.</li>
+      <li>Provide paid plans, process subscriptions and apply plan limits when billing is enabled.</li>
+      <li>Count aggregate visits and clicks on the public pages so we can understand whether the product is useful, without tracking individuals.</li>
       <li>Operate, secure and troubleshoot the application, including retries and error logs.</li>
       <li>Respond to your requests and comply with legal obligations.</li>
     </ul>
@@ -56,17 +44,18 @@
     <p>When you accept an invitation to a team, the campaign owner sees the display name typed in LinkFlow by the inviter or by you, whether you published a campaign post and when. They never see your drafts, the text of your posts or your publishing failures. The display name is never copied from LinkedIn.</p>
 
     <h2>4. Legal basis</h2>
-    <p>We process data based on your consent (granted through LinkedIn's authorization screen and our own consent screen), the performance of our service to you, and our legitimate interest in operating and securing the application.</p>
+    <p>We process data based on your consent (granted through LinkedIn's authorization screen and our own consent screen), the performance of our service to you, and our legitimate interest in operating, securing and improving the application. Aggregate usage counters do not identify individuals.</p>
 
     <h2>5. Sharing</h2>
-    <p>We do not sell personal data. We share data only with service providers that host and operate the application: Hetzner (hosting), Telegram (delivery of site-access one-time codes to the operator), GitHub Pages (these public legal pages), and LinkedIn as necessary to publish the content you approve, plus when required by law. See our <a href="subprocessors.html">subprocessor list</a> for details.</p>
+    <p>We do not sell personal data. We share data only with service providers that host and operate the application: Hetzner (hosting), Stripe (payments, subscriptions and the customer billing portal when billing is enabled), Telegram (delivery of one-time access codes for the operator gate), GitHub Pages (these public legal pages), and LinkedIn as necessary to publish the content you approve, plus when required by law. See our <a href="subprocessors.html">subprocessor list</a> for details.</p>
 
     <h2>6. Retention and deletion</h2>
-    <p>We keep your member ID and OAuth token while your authorization is connected. Disconnecting or authorization expiry erases your member ID, token, consent record and API content immediately. Your typed display name, campaigns, drafts and publication records stay in LinkFlow until you delete them, leave the team or are removed from it; participation records never contain your LinkedIn member ID or token. Token reminders are removed when you reconnect or disconnect. Technical logs are retained for a short period for security and troubleshooting.</p>
+    <p>We keep your member ID and OAuth token while your authorization is connected. Disconnecting or authorization expiry erases your member ID, token, consent record and API content immediately. Your typed display name, campaigns, drafts and publication records stay in LinkFlow until you delete them, leave the team or are removed from it; participation records never contain your LinkedIn member ID or token. Token reminders are removed when you reconnect or disconnect. Billing records (plan, status and Stripe identifiers) are kept while a subscription exists and afterwards only as long as needed for accounting and legal obligations. Aggregate usage counters contain no personal data and are kept as daily totals. Technical logs are retained for a short period for security and troubleshooting.</p>
 
     <h2>7. Your choices and rights</h2>
     <ul>
       <li>Withdraw consent and disconnect your LinkedIn account from within LinkFlow.</li>
+      <li>Manage or cancel a paid subscription from the Stripe Customer Portal.</li>
       <li>Request access, correction or deletion of your data by contacting us.</li>
       <li>Object to or restrict certain processing where applicable by law.</li>
     </ul>
@@ -76,7 +65,7 @@
     <p>We use encryption in transit and at rest, access controls and logging. If we become aware of a security incident that could affect LinkedIn or its members, we will notify LinkedIn within 24 hours as required by our API commitments.</p>
 
     <h2>9. Cookies</h2>
-    <p>LinkFlow uses only essential cookies needed for authentication and security. We do not use advertising trackers or third-party analytics cookies.</p>
+    <p>LinkFlow uses only essential cookies needed for authentication and security. We do not use advertising trackers, third-party analytics scripts or analytics cookies. The public page counters described above are cookieless and aggregate.</p>
 
     <h2>10. Changes</h2>
     <p>We may update this policy. We will post the new version on this page and update the date above.</p>
@@ -88,7 +77,7 @@
       LinkFlow is an independent project. It is not affiliated with, sponsored by or endorsed by LinkedIn. Your use of LinkedIn is governed by LinkedIn's own <a href="https://www.linkedin.com/legal/privacy-policy">Privacy Policy</a> and <a href="https://www.linkedin.com/legal/user-agreement">User Agreement</a>.
     </div>
     <footer>
-      <a href="index.html">Legal</a> · <a href="terms.html">Terms of Use</a>
+      <a href="index.html">Legal</a> · <a href="terms.html">Terms of Use</a> · <a href="subprocessors.html">Subprocessors</a> · <a href="https://linkflow.veltstone.com/">LinkFlow</a>
     </footer>
   </main>
 </body>
